@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Tetris</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="left-panel">
+            <h1 class="title">TETRIS</h1>
+            <div class="score-board">
+                <div class="score-title">SCORE</div>
+                <div class="score-value" id="score">0</div>
+            </div>
+            <div class="score-board">
+                <div class="score-title">LEVEL</div>
+                <div class="score-value" id="level">1</div>
+            </div>
+            <div class="score-board">
+                <div class="score-title">LINES</div>
+                <div class="score-value" id="lines">0</div>
+            </div>
+            
+            <div class="controls-guide">
+                <h3>CONTROLS</h3>
+                <p><span>&#8592; &#8594;</span> Move</p>
+                <p><span>&#8593;</span> Rotate</p>
+                <p><span>&#8595;</span> Soft Drop</p>
+                <p><span>Space</span> Hard Drop</p>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="tetris-canvas" width="300" height="600"></canvas>
+            <div id="game-over-screen" class="overlay hidden">
+                <h2>GAME OVER</h2>
+                <button id="restart-btn" class="btn">RESTART</button>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="next-block-container">
+                <div class="next-title">NEXT</div>
+                <canvas id="next-canvas" width="120" height="120"></canvas>
+            </div>
+            
+            <div class="actions">
+                <button id="pause-btn" class="btn">PAUSE</button>
+            </div>
+        </div>
+    </div>
+    <script src="tetris.js"></script>
+</body>
+</html>
